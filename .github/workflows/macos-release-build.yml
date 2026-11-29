@@ -76,10 +76,11 @@ jobs:
           cache: npm
 
       - name: Setup Java 25 (for bridge builds)
-        uses: actions/setup-java@v6.1.0
+        uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: "25"
+          problem-matcher: true
 
       - name: Setup Gradle cache and validate wrappers
         uses: gradle/actions/setup-gradle@v6.4.1
