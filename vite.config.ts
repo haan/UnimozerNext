@@ -7,6 +7,8 @@ export default defineConfig({
   resolve: {
     alias: [
       { find: "@", replacement: path.resolve(import.meta.dirname, "src") },
+      // Monaco imports a vendored copy here. Use the sanitizer pinned in package.json.
+      { find: "./dompurify/dompurify.js", replacement: "dompurify" },
       {
         find: /^monaco-themes\/themes/,
         replacement: path.resolve(import.meta.dirname, "node_modules/monaco-themes/themes")
