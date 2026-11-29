@@ -732,6 +732,8 @@ export const CodePanel = memo(
                 onChange(next);
               }}
               options={{
+                // Chromium's EditContext can interleave typed text with existing source under load.
+                editContext: false,
                 fontSize,
                 fontFamily: fontFamily && fontFamily !== "system"
                   ? `"${fontFamily}", monospace`
