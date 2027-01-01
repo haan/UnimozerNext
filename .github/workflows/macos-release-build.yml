@@ -41,14 +41,14 @@ jobs:
       matrix:
         include:
           - arch: x64
-            os: macos-15-intel
+            os: macos-26-intel
             rust_target: x86_64-apple-darwin
             updater_target: darwin-x86_64
             jdk_dir: mac-x64
             jdtls_config_dir: config_mac
             tauri_config: src-tauri/tauri.macos.x64.conf.json
           - arch: arm64
-            os: macos-15
+            os: macos-26
             rust_target: aarch64-apple-darwin
             updater_target: darwin-aarch64
             jdk_dir: mac-arm64

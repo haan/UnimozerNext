@@ -205,7 +205,7 @@ Steps in order:
 5. `npm run test:unit`
 6. Playwright install + `npm run test:e2e`
 
-A separate Java bridge matrix runs on `windows-latest`, `macos-15`, and
+A separate Java bridge matrix runs on `windows-latest`, `macos-26`, and
 `ubuntu-24.04`. It installs
 Temurin Java 25, validates the committed Gradle Wrapper JARs, and exercises the
 native wrapper launchers. It then runs `npm run test:java`, `npm run build:parser`,
